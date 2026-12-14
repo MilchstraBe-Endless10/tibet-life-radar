@@ -2,7 +2,7 @@ part of 'main.dart';
 
 const authors = ['扎西的镜头', '高原小阿曲', 'Lobsang', '山南小鹿'];
 const faces = ['tashi', 'qumei', 'lobsang', 'deer'];
-const stories = ['在拉萨的慢生活清单', '八廓街的日与夜', '适合新手的高原徒步路线', '藏地手艺人的一天'];
+const stories = ['在拉萨的慢生活清单', '八廓街的日与夜', '新手的高原徒步路线', '藏地手艺人的一天'];
 const covers = ['tenzin', 'girl', 'hike', 'artisan'];
 const bodies = [
   '一早走到老城，先喝一杯甜茶。趁阳光还没照满街道，带上相机去找一扇漂亮的窗。等到傍晚，就去听听街角的吉他。',

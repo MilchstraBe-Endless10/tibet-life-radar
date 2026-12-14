@@ -342,7 +342,14 @@ Widget card(
   final info = Column(
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
-      txt(i.title, small ? 15 : 16, ink, true, 2),
+      if (MediaQuery.textScalerOf(c).scale(16) > 18)
+        txt(i.title, small ? 15 : 16, ink, true, 2)
+      else
+        FittedBox(
+          fit: BoxFit.scaleDown,
+          alignment: Alignment.centerLeft,
+          child: txt(i.title, small ? 15 : 16, ink, true, 1),
+        ),
       gap(5),
       txt('${date ?? i.date}  ${i.time}', 12, muted, false, 1),
       gap(3),
