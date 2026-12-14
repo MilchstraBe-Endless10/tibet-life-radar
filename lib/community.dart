@@ -1,9 +1,9 @@
 part of 'main.dart';
 
 const authors = ['扎西的镜头', '高原小阿曲', 'Lobsang', '山南小鹿'];
-const faces = ['camera', 'girl', 'hike', 'craft'];
+const faces = ['tashi', 'qumei', 'lobsang', 'deer'];
 const stories = ['在拉萨的慢生活清单', '八廓街的日与夜', '适合新手的高原徒步路线', '藏地手艺人的一天'];
-const covers = ['palace', 'girl', 'hike', 'craft'];
+const covers = ['tenzin', 'girl', 'hike', 'artisan'];
 const bodies = [
   '一早走到老城，先喝一杯甜茶。趁阳光还没照满街道，带上相机去找一扇漂亮的窗。等到傍晚，就去听听街角的吉他。',
   '白天是转经的街巷，晚上是热闹的市集。在这里，你可以看到拉萨人寻常的生活，也能和来自各地的朋友聊上几句。今天最喜欢的是巷子里那盏刚点亮的灯。',
@@ -299,9 +299,9 @@ class Story extends StatelessWidget {
                 gap(10),
                 for (final (user, msg, photo) in [
                   for (var v in replies)
-                    (d.read('name', 'Tenzin'), v, 'camera'),
-                  ('丹增', '很喜欢这组照片！每次来都有不同的感受。', 'camera'),
-                  ('小鹿在路上', '傍晚的光线太好看了。', 'hike'),
+                    (d.read('name', 'Tenzin'), v, 'tenzin'),
+                  ('丹增', '很喜欢这组照片！每次来都有不同的感受。', 'lobsang'),
+                  ('小鹿在路上', '傍晚的光线太好看了。', 'deer'),
                 ])
                   ListTile(
                     contentPadding: EdgeInsets.zero,

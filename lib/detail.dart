@@ -81,6 +81,9 @@ class Details extends StatelessWidget {
     final saved = d.has('saved', i.id);
     final pics = [
       i.id,
+      if (i.id == 'music') ...['guitar', 'crowd'],
+      if (i.id == 'craft') ...['artisan', 'buttertea'],
+      if (i.place) ...['buttertea', 'palace'],
       if (i.id != 'market') 'market',
       'night',
       if (i.id != 'palace') 'palace',

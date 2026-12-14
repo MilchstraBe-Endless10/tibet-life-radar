@@ -190,7 +190,7 @@ class Profile extends StatelessWidget {
               bottom: 44,
               child: Row(
                 children: [
-                  avatar('camera', 75),
+                  avatar('tenzin', 75),
                   space(12),
                   Expanded(
                     child: Column(
