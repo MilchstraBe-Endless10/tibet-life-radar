@@ -3,6 +3,11 @@
 <p align="center">在拉萨，今晚有两小时、预算 50 元，一个人能去哪儿？</p>
 <p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a> · <a href="docs/screens.jpg">16 个界面</a> · <a href="docs/devices.md">设备适配</a> · <a href="LICENSE">MIT</a></p>
 
+<p align="center"><strong><a href="https://github.com/MilchstraBe-Endless10/tibet-life-radar/releases/download/v0.1.0/tibet-life-radar-v0.1.0.apk">下载 Android 体验版 APK · v0.1.0</a></strong>　·　<a href="https://github.com/MilchstraBe-Endless10/tibet-life-radar/releases/tag/v0.1.0">版本说明与 SHA-256 校验</a></p>
+<p align="center">Android 7.0 及以上 · 59 MiB · 调试证书签名</p>
+
+用安卓手机点击上方链接，下载后打开 APK，按系统提示安装。无需编译源码。
+
 西藏生活雷达帮助在西藏生活或短暂停留的人，根据时间、地点和预算选择附近的活动与小店。拉萨试点把“发现一场街头音乐会、查看是否要预约、顺路找间茶馆”串成一段可收藏的小行程。
 
 ![从左到右依次是首页、今晚有什么、活动详情和在地创作者，均由 Flutter 页面渲染](docs/overview.jpg)

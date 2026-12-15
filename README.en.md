@@ -3,6 +3,11 @@
 <p align="center">Two hours in Lhasa, ¥50 to spend, going solo. What’s on tonight?</p>
 <p align="center"><a href="README.md">简体中文</a> · <strong>English</strong> · <a href="docs/screens.jpg">16 screens</a> · <a href="docs/devices.md#english">Device testing</a> · <a href="LICENSE">MIT</a></p>
 
+<p align="center"><strong><a href="https://github.com/MilchstraBe-Endless10/tibet-life-radar/releases/download/v0.1.0/tibet-life-radar-v0.1.0.apk">Download Android preview APK · v0.1.0</a></strong> · <a href="https://github.com/MilchstraBe-Endless10/tibet-life-radar/releases/tag/v0.1.0">Release notes and SHA-256</a></p>
+<p align="center">Android 7.0+ · 59 MiB · Signed with a debug certificate</p>
+
+On your Android phone, tap the download link above, open the APK and follow the installation prompts. No build tools are required.
+
 Tibet Life Radar helps residents and visitors choose local events and places that fit their time, location and budget. In the Lhasa pilot, you can find a street concert, check whether you need a reservation and save a nearby teahouse for later.
 
 ![Flutter screens showing the home feed, tonight’s events, event details and local creators](docs/overview.jpg)
