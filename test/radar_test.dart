@@ -49,9 +49,16 @@ void main() {
     );
     expect(Filter(query: '已满员').results.single.available, false);
   });
-  for (final width in [390, 320]) {
+  // Logical pixels. The last three match the compact, unfolded and tablet AVDs.
+  for (final (width, height) in [
+    (390, 844),
+    (320, 700),
+    (360, 640),
+    (841, 701),
+    (1280, 800),
+  ]) {
     testWidgets('探索、筛选、行程、收藏和社区 $width', (t) async {
-      t.view.physicalSize = Size(width.toDouble(), width == 390 ? 844 : 700);
+      t.view.physicalSize = Size(width.toDouble(), height.toDouble());
       t.view.devicePixelRatio = 1;
       addTearDown(t.view.reset);
       if (capture) await t.runAsync(loadFonts);
