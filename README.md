@@ -68,4 +68,4 @@ APK 位于 `build/app/outputs/flutter-apk/app-release.apk`。包名为 `com.nuol
 
 ## 授权与素材
 
-原创代码采用 [MIT 许可证](LICENSE)。[字体许可](assets/MaShanZheng-OFL.txt)和[图片、品牌及第三方依赖说明](NOTICE.md)单列。欢迎通过 Issue 反馈，请附设备型号、系统、复现步骤及已隐去个人信息的截图。
+原创代码采用 [MIT 许可证](LICENSE)。Logo、应用图标、演示图片和截图不在 MIT 许可范围内。[字体许可](assets/MaShanZheng-OFL.txt)和[图片、品牌及第三方依赖说明](NOTICE.md)单列。欢迎通过 Issue 反馈，请附设备型号、系统、复现步骤及已隐去个人信息的截图。

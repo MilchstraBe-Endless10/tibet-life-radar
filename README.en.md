@@ -68,4 +68,4 @@ The APK is written to `build/app/outputs/flutter-apk/app-release.apk`. The appli
 
 ## License and artwork
 
-Original code is under the [MIT License](LICENSE). See the [font license](assets/MaShanZheng-OFL.txt) and [artwork, brand and dependency notices](NOTICE.md). For bug reports, include the device model, OS version, steps to reproduce and a redacted screenshot.
+Original code is under the [MIT License](LICENSE). The logo, app icons, demo images and screenshots are outside the MIT license. See the [font license](assets/MaShanZheng-OFL.txt) and [artwork, brand and dependency notices](NOTICE.md). For bug reports, include the device model, OS version, steps to reproduce and a redacted screenshot.
